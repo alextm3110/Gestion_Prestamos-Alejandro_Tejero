@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Préstamos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Gestión de Préstamos</h1>
+        <form id="formPrestamo">
+            <input type="hidden" id="indiceEditar">
+            <input type="text" id="nombreAlumno" placeholder="Nombre del alumno" required>
+            <select id="material">
+                <option value="Cargador">Cargador</option>
+                <option value="Ratón">Ratón</option>
+                <option value="Portátil">Portátil</option>
+                <option value="Otros">Otros</option>
+            </select>
+            <div>
+                <label><input type="radio" name="turno" value="Mañana" checked> Mañana</label>
+                <label><input type="radio" name="turno" value="Tarde"> Tarde</label>
+            </div>
+            <label>
+                <input type="checkbox" id="devuelto"> Devuelto
+            </label>
+            <button type="submit">Guardar</button>
+        </form>
+        <input type="text" id="buscador" placeholder="Buscar por nombre...">
+        <select id="filtro">
+            <option value="todos">Todos</option>
+            <option value="pendientes">Pendientes</option>
+            <option value="devueltos">Devueltos</option>
+        </select>
+        <table>
+            <thead>
+                <tr>
+                    <th>Alumno</th>
+                    <th>Material</th>
+                    <th>Turno</th>
+                    <th>Devuelto</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="listaPrestamos"></tbody>
+        </table>
+        <p id="mensajeVacio"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
